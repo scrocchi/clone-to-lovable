@@ -1,0 +1,10 @@
+{
+  "name": "clone-to-lovable",
+  "description": "Pixel-perfect clone any website into a Lovable-managed modern web app, section by section, with measure-don't-guess and mobile-first discipline.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Juan Scrocchi",
+    "email": "projects@scrocchi.co"
+  },
+  "keywords": ["lovable", "clone", "migration", "pixel-perfect", "playwright", "tailwind", "tanstack"]
+}

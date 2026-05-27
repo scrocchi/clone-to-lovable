@@ -1,0 +1,15 @@
+{
+  "name": "scrocchi-skills",
+  "owner": {
+    "name": "Juan Scrocchi",
+    "email": "projects@scrocchi.co"
+  },
+  "description": "Juan Scrocchi's Claude Code plugins.",
+  "plugins": [
+    {
+      "name": "clone-to-lovable",
+      "source": "./",
+      "description": "Pixel-perfect clone any website into a Lovable-managed modern web app, section by section."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+# Local capture / working material — never the deliverable
+_source/
+*.local
+.env
+.env.*
+!.env.example
+
+# QA artifacts
+qa-*.png
+live-*.png
+.playwright-mcp/
+
+# OS / editor
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# Node
+node_modules/
